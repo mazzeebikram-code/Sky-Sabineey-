@@ -1,0 +1,6 @@
+{
+  "name": "sky horaa",
+  "description": "An elegant, YouTube-inspired video sharing platform that allows you to explore custom categories, watch featured streams, scroll interactive shorts, subscribe to creators, and upload your own video content.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
